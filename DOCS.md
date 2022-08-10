@@ -43,10 +43,6 @@ Inset checkbox can be used to toggle the inset on or off. If it is off (Default)
 box-shadow: 8px 8px 7px 0px rgba(42,48,81,0.9), inset 0px 0px 15px 5px rgba(42,48,81,0.9);
 ```
 
-#### #FutureRoadmap
 
-- Pre-Styled Box-Shadows
-- Text Shadow Generator with set of Pre-Styled text shadows
-
-## Author
+#### Author
 [@CHETAN_SAPKAL](https://github.com/chetanraje)
