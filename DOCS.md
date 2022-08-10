@@ -4,7 +4,7 @@
 
 - Use Sliders to change following properties to create desired shadow effects.
 
-##### @Tweaks
+### @Tweaks
 
 <img src='https://user-images.githubusercontent.com/68210482/183656484-5229c51b-f249-46b3-b30c-c27f15174a40.png' style="width:35vw; min-width:200px;">
 
